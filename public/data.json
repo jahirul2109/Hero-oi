@@ -1,0 +1,218 @@
+[
+  {
+    "image": "https://example.com/images/app1.png",
+    "title": "ChatConnect",
+    "companyName": "BlueWave Technologies",
+    "id": 1,
+    "description": "A fast and secure messaging app to connect with friends and family worldwide.",
+    "size": 85,
+    "reviews": 12450,
+    "ratingAvg": 4.5,
+    "downloads": 500000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 650 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 3500 },
+      { "name": "5 star", "count": 6600 }
+    ]
+  },
+  {
+    "image": "https://example.com/images/app2.png",
+    "title": "FitTrack Pro",
+    "companyName": "Healthify Labs",
+    "id": 2,
+    "description": "Track workouts, monitor progress, and achieve your fitness goals.",
+    "size": 120,
+    "reviews": 8750,
+    "ratingAvg": 4.3,
+    "downloads": 300000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 450 },
+      { "name": "3 star", "count": 900 },
+      { "name": "4 star", "count": 2800 },
+      { "name": "5 star", "count": 4300 }
+    ]
+  },
+  {
+    "image": "https://example.com/images/app3.png",
+    "title": "FoodieExpress",
+    "companyName": "QuickBite Inc.",
+    "id": 3,
+    "description": "Order food from your favorite restaurants with fast delivery.",
+    "size": 95,
+    "reviews": 15400,
+    "ratingAvg": 4.1,
+    "downloads": 800000,
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 1100 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 4500 },
+      { "name": "5 star", "count": 6400 }
+    ]
+  },
+  {
+    "image": "https://example.com/images/app4.png",
+    "title": "TravelMate",
+    "companyName": "Wanderlust Apps",
+    "id": 4,
+    "description": "Discover destinations, book hotels, and plan your trips easily.",
+    "size": 140,
+    "reviews": 6400,
+    "ratingAvg": 4.6,
+    "downloads": 200000,
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 500 },
+      { "name": "4 star", "count": 1800 },
+      { "name": "5 star", "count": 3750 }
+    ]
+  },
+  {
+    "image": "https://example.com/images/app5.png",
+    "title": "BudgetWise",
+    "companyName": "FinCore Solutions",
+    "id": 5,
+    "description": "Manage expenses, set budgets, and track savings goals.",
+    "size": 60,
+    "reviews": 5200,
+    "ratingAvg": 4.4,
+    "downloads": 150000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 300 },
+      { "name": "3 star", "count": 700 },
+      { "name": "4 star", "count": 1600 },
+      { "name": "5 star", "count": 2400 }
+    ]
+  },
+  {
+    "image": "https://example.com/images/app6.png",
+    "title": "Learnify",
+    "companyName": "EduSmart Co.",
+    "id": 6,
+    "description": "Access thousands of courses and enhance your skills.",
+    "size": 200,
+    "reviews": 9800,
+    "ratingAvg": 4.7,
+    "downloads": 450000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 300 },
+      { "name": "3 star", "count": 800 },
+      { "name": "4 star", "count": 2500 },
+      { "name": "5 star", "count": 6000 }
+    ]
+  },
+  {
+    "image": "https://example.com/images/app7.png",
+    "title": "PhotoMaster",
+    "companyName": "PixelWorks Studio",
+    "id": 7,
+    "description": "Edit photos with professional filters and tools.",
+    "size": 110,
+    "reviews": 11200,
+    "ratingAvg": 4.2,
+    "downloads": 600000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 3200 },
+      { "name": "5 star", "count": 5100 }
+    ]
+  },
+  {
+    "image": "https://example.com/images/app8.png",
+    "title": "GameZone Arena",
+    "companyName": "NextGen Games",
+    "id": 8,
+    "description": "Play exciting multiplayer games with friends online.",
+    "size": 250,
+    "reviews": 21000,
+    "ratingAvg": 4.0,
+    "downloads": 1000000,
+    "ratings": [
+      { "name": "1 star", "count": 2000 },
+      { "name": "2 star", "count": 2500 },
+      { "name": "3 star", "count": 4000 },
+      { "name": "4 star", "count": 6000 },
+      { "name": "5 star", "count": 6500 }
+    ]
+  },
+  {
+    "image": "https://example.com/images/app9.png",
+    "title": "MeditateNow",
+    "companyName": "CalmMind Studios",
+    "id": 9,
+    "description": "Guided meditations and sleep stories for better well-being.",
+    "size": 75,
+    "reviews": 4300,
+    "ratingAvg": 4.8,
+    "downloads": 120000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 3080 }
+    ]
+  },
+  {
+    "image": "https://example.com/images/app10.png",
+    "title": "ShopEasy",
+    "companyName": "RetailHub Ltd.",
+    "id": 10,
+    "description": "Browse and shop millions of products with exclusive deals.",
+    "size": 130,
+    "reviews": 18700,
+    "ratingAvg": 4.3,
+    "downloads": 900000,
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 1200 },
+      { "name": "3 star", "count": 3000 },
+      { "name": "4 star", "count": 6000 },
+      { "name": "5 star", "count": 7600 }
+    ]
+  },
+  {
+    "image": "https://example.com/images/app11.png",
+    "title": "NewsFlash",
+    "companyName": "Global Media Corp",
+    "id": 11,
+    "description": "Stay updated with breaking news from around the world.",
+    "size": 55,
+    "reviews": 6700,
+    "ratingAvg": 4.1,
+    "downloads": 250000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 2000 },
+      { "name": "5 star", "count": 2500 }
+    ]
+  },
+  {
+    "image": "https://example.com/images/app12.png",
+    "title": "LanguageLeap",
+    "companyName": "LinguaTech",
+    "id": 12,
+    "description": "Learn new languages with interactive lessons and quizzes.",
+    "size": 150,
+    "reviews": 8900,
+    "ratingAvg": 4.6,
+    "downloads": 400000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 300 },
+      { "name": "3 star", "count": 700 },
+      { "name": "4 star", "count": 2500 },
+      { "name": "5 star", "count": 5200 }
+    ]
+  }
+]
