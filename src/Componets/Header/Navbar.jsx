@@ -4,6 +4,7 @@ import { NavLink } from 'react-router'
 const links = <>
   <li><NavLink className={({isActive})=> isActive ? "bg-green-500 text-white" : ""} to="/">Home</NavLink> </li>
   <li><NavLink className={({isActive})=> isActive ? "bg-green-500 text-white" : ""} to= "/apps">Apps</NavLink> </li>
+  <li><NavLink className={({isActive})=> isActive ? "bg-green-500 text-white" : ""} to= "/installs">Installs</NavLink> </li>
 </>
 const Navbar = () => {
   return (

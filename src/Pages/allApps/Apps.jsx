@@ -1,10 +1,12 @@
-import React from 'react'
+import React, { useState } from 'react'
 import { useLoaderData } from 'react-router'
 import ShowAllApps from './ShowAllApps/ShowAllApps';
 
 const Apps = () => {
-    const data = useLoaderData();
-    console.log(data)
+  const [search, setSearch] = useState('');
+  const data = useLoaderData();
+  const filterData = data.filter(book => book.title.toLowerCase().includes(search.toLowerCase()))
+  console.log(data)
   return (
     <div className='my-20'>
       <div className='text-center'>
@@ -13,13 +15,18 @@ const Apps = () => {
       </div>
       {/* Card Box */}
       <div>
-      <div className='flex justify-between items-center'>
-        <h1>()Apps Found</h1>
-        <input type="text" placeholder='Sarech' />
-      </div>
-      <div className='grid grid-cols-4 gap-4 bg-gray-100'>
-        {data.map(app => <ShowAllApps app = {app}></ShowAllApps>)}
-      </div>
+        <div className='flex justify-between items-center'>
+          <h1>({filterData.length})Apps Found</h1>
+          <input
+            onChange={(e) => {
+              e.preventDefault();
+              setSearch(e.target.value);
+            }}
+            type="text" placeholder='Sarech' />
+        </div>
+        <div className='grid grid-cols-4 gap-4 flex-1 min-h-screen bg-gray-100'>
+          {filterData.map(app => <ShowAllApps app={app}></ShowAllApps>)}
+        </div>
       </div>
     </div>
   )

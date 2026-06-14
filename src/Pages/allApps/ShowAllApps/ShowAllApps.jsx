@@ -4,7 +4,7 @@ import { Link } from 'react-router'
 const ShowAllApps = ({ app }) => {
     return (
         <Link to={`/details/${app.id}`}>
-            <div className='p-4 shadow-2xl flex flex-col justify-center items-center gap-3 rounded-xl '>
+            <div className='p-4 shadow-2xl flex text-green-600 flex-col justify-center items-center gap-3 rounded-xl '>
                 {/* Img */}
                 <div>
                     <img

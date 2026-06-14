@@ -4,9 +4,11 @@ import Root from '../Root/Root'
 import Home from '../Pages/Home/Home'
 import Apps from '../Pages/allApps/Apps'
 import AppDetails from '../Pages/AppDetails/AppDetails'
+import Installs from '../Pages/InstallsList/Installs'
 const route = createBrowserRouter([
     {
         path : '/',
+        errorElement : <div>Loading........</div>,
         Component : Root ,
         children : [
             {index : true ,
@@ -22,6 +24,10 @@ const route = createBrowserRouter([
                 path :'details/:id',
                 loader : ({params})=> fetch ('/data.json'),
                 element : (<Suspense fallback = {<div>Loooding</div>}> <AppDetails></AppDetails> </Suspense>)
+            },
+            {
+                path : 'installs',
+                Component : Installs
             }
         ]
     }
