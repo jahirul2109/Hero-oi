@@ -5,6 +5,8 @@ import Home from '../Pages/Home/Home'
 import Apps from '../Pages/allApps/Apps'
 import AppDetails from '../Pages/AppDetails/AppDetails'
 import Installs from '../Pages/InstallsList/Installs'
+import SignIn from '../Pages/SignIn-Signup/SignIn'
+import SingnUp from '../Pages/SignIn-Signup/SingnUp'
 const route = createBrowserRouter([
     {
         path : '/',
@@ -28,6 +30,14 @@ const route = createBrowserRouter([
             {
                 path : 'installs',
                 Component : Installs
+            } ,
+            {
+                path : '/signIn',
+                Component : SignIn
+            },
+            {
+                path : '/signUp',
+                Component : SingnUp
             }
         ]
     }
