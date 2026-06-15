@@ -4,16 +4,18 @@ import { AuthContext } from '../../Auth/AuthContext/AuthContext';
 import { auth } from '../../firebase/firebase.config';
 
 const Navbar = () => {
+  const { user, logout, loading, setLoading } = useContext(AuthContext);
   const links = <>
     <li><NavLink className={({ isActive }) => isActive ? "bg-green-500 text-white" : ""} to="/">Home</NavLink> </li>
     <li><NavLink className={({ isActive }) => isActive ? "bg-green-500 text-white" : ""} to="/apps">Apps</NavLink> </li>
     <li><NavLink className={({ isActive }) => isActive ? "bg-green-500 text-white" : ""} to="/installs">Installs</NavLink> </li>
-  </>;
-  const { user , logout } = useContext(AuthContext);
-  const handelLogut =()=> {
+    {user ? <li><NavLink className={({ isActive }) => isActive ? "bg-green-500 text-white" : ""} to="/dashborad">Dashborad</NavLink> </li> : "" }
+  </>
+  console.log(user)
+  const handelLogut = () => {
     logout()
-    .then(() => console.log('Logout Successfully'))
-    .catch(err => console.log(err))
+      .then(() => console.log('Logout Successfully'))
+      .catch(err => console.log(err))
   }
   console.log(user)
   return (
@@ -29,7 +31,7 @@ const Navbar = () => {
             {links}
           </ul>
         </div>
-        <a className="btn btn-ghost text-xl">Hero Ui</a>
+        <a className="btn btn-ghost text-xl">{user ? user.displayName : "Hero io"}</a>
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1">
@@ -37,7 +39,7 @@ const Navbar = () => {
         </ul>
       </div>
       <div className="navbar-end">
-        {user ? <button className="btn">Logout</button> : <NavLink to='/signIn' className="btn">Sign in</NavLink>}
+        {user ? <button className="btn" disabled={loading} onClick={handelLogut}>{loading ? "Loging Out" : "Logout"}</button> : <NavLink to='/signIn' className="btn">Sign in</NavLink>}
       </div>
     </div>
   )

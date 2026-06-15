@@ -8,7 +8,7 @@ const ShowAllApps = ({ app }) => {
                 {/* Img */}
                 <div>
                     <img
-                        className='w-full '
+                        className='w-full rounded-md '
                         src={appsImg} alt={app.image} />
 
                 </div>
@@ -18,8 +18,8 @@ const ShowAllApps = ({ app }) => {
                 </h1>
                 {/* Rating and Download qnt */}
                 <div>
-                    <button>Dwn</button>
-                    <button>Rating</button>
+                    <h1 className='text-3xl font-bold'>{app.downloads / 10000}M</h1 >
+                    <h1 className='text-3xl font-bold'>Rating</h1 >
                 </div>
             </div>
         </Link>

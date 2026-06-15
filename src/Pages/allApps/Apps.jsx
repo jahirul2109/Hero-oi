@@ -8,7 +8,7 @@ const Apps = () => {
   const filterData = data.filter(book => book.title.toLowerCase().includes(search.toLowerCase()))
   console.log(data)
   return (
-    <div className='my-20'>
+    <div className='my-20 w-10/12 mx-auto'>
       <div className='text-center'>
         <h1 className='font-extrabold text-5xl'>Our All Application</h1>
         <p className='text-gray-500'>Explore All Apps on the Market Developed by us . We code for millions</p>
@@ -24,7 +24,7 @@ const Apps = () => {
             }}
             type="text" placeholder='Sarech' />
         </div>
-        <div className='grid grid-cols-4 gap-4 flex-1 min-h-screen bg-gray-100'>
+        <div className='grid grid-cols-4 gap-10 flex-1 min-h-screen '>
           {filterData.map(app => <ShowAllApps app={app}></ShowAllApps>)}
         </div>
       </div>

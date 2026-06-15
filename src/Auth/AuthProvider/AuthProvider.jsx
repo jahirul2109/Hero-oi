@@ -27,10 +27,11 @@ const AuthProvider = ({ children }) => {
         }
     }, [])
     const authInfo = {
-        createUser: signUp,
+        signUp: signUp,
         signIn: signIn,
         user: user,
         loading: loading,
+        setLoading : setLoading,
         logout : logout ,
 
     }

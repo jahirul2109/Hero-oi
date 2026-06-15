@@ -9,6 +9,6 @@ import AuthProvider from './Auth/AuthProvider/AuthProvider.jsx'
 createRoot(document.getElementById('root')).render(
   <AuthProvider>
     <RouterProvider router={route}>
-    </RouterProvider>,
+    </RouterProvider>
   </AuthProvider>
 )
